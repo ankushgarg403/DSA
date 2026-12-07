@@ -1,64 +1,106 @@
-/**
- * Definition for a binary tree node.
- * struct TreeNode {
- *     int val;
- *     TreeNode *left;
- *     TreeNode *right;
- *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
- *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
- *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
- * };
- */
+
 class Solution {
 public:
-    void inorder(TreeNode* root , vector<int> &ans){
-        if(root == NULL) return;
-        
-        inorder(root -> left , ans);
-        ans.push_back(root -> val);
-        inorder(root -> right , ans);
+
+    TreeNode* head = NULL;
+    TreeNode* tail = NULL;
+
+    TreeNode* inorder(TreeNode* root) {
+
+        if(root == NULL) return NULL;
+
+        inorder(root->left);
+
+        TreeNode* newNode = new TreeNode(root->val);
+
+        if(head == NULL) {
+            head = newNode;
+            tail = newNode;
+        }
+        else {
+            tail->right = newNode;
+            tail = newNode;
+        }
+
+        inorder(root->right);
+
+        return head;
     }
 
-    vector<int> mergeArray(vector<int> a , vector<int> b){
-        int n1 = a.size();
-        int n2 = b.size();
-        vector<int> ans(n1+n2);
-        
-        int i = 0 , j = 0;
-        int k = 0;
-        
-        while(i < n1 && j < n2){
-            if(a[i] < b[j]){
-                ans[k++] = a[i];
-                i++;
-            }    
-            else{
-                ans[k++] = b[j];
-                j++;
+    TreeNode* merge(TreeNode* a, TreeNode* b) {
+
+        TreeNode* head = NULL;
+        TreeNode* tail = NULL;
+
+        while(a != NULL && b != NULL) {
+
+            TreeNode* temp;
+
+            if(a->val <= b->val) {
+                temp = a;
+                a = a->right;
             }
+            else {
+                temp = b;
+                b = b->right;
+            }
+
+            temp->left = tail;
+
+            if(head == NULL) {
+                head = temp;
+            }
+            else {
+                tail->right = temp;
+            }
+
+            tail = temp;
         }
-        
-        while(i < n1){
-            ans[k++] = a[i];
-            i++;
+
+        TreeNode* remaining = (a != NULL) ? a : b;
+
+        while(remaining != NULL) {
+
+            TreeNode* temp = remaining;
+            remaining = remaining->right;
+
+            temp->left = tail;
+
+            if(head == NULL) {
+                head = temp;
+            }
+            else {
+                tail->right = temp;
+            }
+
+            tail = temp;
         }
-        while(j < n2){
-            ans[k++] = b[j];
-            j++;
-        }
-        
-        return ans;
-        
+
+        if(tail != NULL)
+            tail->right = NULL;
+
+        return head;
     }
+
     vector<int> getAllElements(TreeNode* root1, TreeNode* root2) {
-        vector<int> ans1;
-        vector<int> ans2;
-        
-        inorder(root1 , ans1);
-        inorder(root2 , ans2);
-        
-        vector<int> mergea = mergeArray(ans1,ans2);
-        
-        return mergea;
+
+        head = NULL;
+        tail = NULL;
+        TreeNode* list1 = inorder(root1);
+
+        head = NULL;
+        tail = NULL;
+        TreeNode* list2 = inorder(root2);
+
+        TreeNode* ll = merge(list1, list2);
+
+        vector<int> ans;
+
+        while(ll != NULL) {
+            ans.push_back(ll->val);
+            ll = ll->right;
+        }
+
+        return ans;
     }
 };
