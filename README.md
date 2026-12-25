@@ -334,6 +334,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/ankushgarg403/DSA/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/ankushgarg403/DSA/tree/master/0067-add-binary) |
+| [0319-bulb-switcher](https://github.com/ankushgarg403/DSA/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/ankushgarg403/DSA/tree/master/0367-valid-perfect-square) |
 | [0445-add-two-numbers-ii](https://github.com/ankushgarg403/DSA/tree/master/0445-add-two-numbers-ii) |
 | [0523-continuous-subarray-sum](https://github.com/ankushgarg403/DSA/tree/master/0523-continuous-subarray-sum) |
@@ -575,4 +576,8 @@
 | [0700-search-in-a-binary-search-tree](https://github.com/ankushgarg403/DSA/tree/master/0700-search-in-a-binary-search-tree) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ankushgarg403/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ankushgarg403/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
