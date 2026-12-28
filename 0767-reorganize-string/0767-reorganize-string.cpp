@@ -52,8 +52,7 @@ public:
         }
 
         if(!pq.empty()){
-            char temp = pq.top().second;
-            ans += temp;
+            ans += pq.top().second;
         }
 
         return ans;
