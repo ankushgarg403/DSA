@@ -169,6 +169,7 @@
 | [0402-remove-k-digits](https://github.com/ankushgarg403/DSA/tree/master/0402-remove-k-digits) |
 | [0520-detect-capital](https://github.com/ankushgarg403/DSA/tree/master/0520-detect-capital) |
 | [0541-reverse-string-ii](https://github.com/ankushgarg403/DSA/tree/master/0541-reverse-string-ii) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0796-rotate-string](https://github.com/ankushgarg403/DSA/tree/master/0796-rotate-string) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/ankushgarg403/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1143-longest-common-subsequence](https://github.com/ankushgarg403/DSA/tree/master/1143-longest-common-subsequence) |
@@ -250,6 +251,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ankushgarg403/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/ankushgarg403/DSA/tree/master/0645-set-mismatch) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/ankushgarg403/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ankushgarg403/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ankushgarg403/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Bit Manipulation
@@ -274,6 +276,7 @@
 | [0561-array-partition](https://github.com/ankushgarg403/DSA/tree/master/0561-array-partition) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ankushgarg403/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0645-set-mismatch](https://github.com/ankushgarg403/DSA/tree/master/0645-set-mismatch) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0910-smallest-range-ii](https://github.com/ankushgarg403/DSA/tree/master/0910-smallest-range-ii) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ankushgarg403/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
@@ -309,6 +312,7 @@
 | [0402-remove-k-digits](https://github.com/ankushgarg403/DSA/tree/master/0402-remove-k-digits) |
 | [0561-array-partition](https://github.com/ankushgarg403/DSA/tree/master/0561-array-partition) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ankushgarg403/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0910-smallest-range-ii](https://github.com/ankushgarg403/DSA/tree/master/0910-smallest-range-ii) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/ankushgarg403/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -337,6 +341,7 @@
 | [0239-sliding-window-maximum](https://github.com/ankushgarg403/DSA/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/ankushgarg403/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ankushgarg403/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -436,6 +441,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/ankushgarg403/DSA/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/ankushgarg403/DSA/tree/master/0299-bulls-and-cows) |
+| [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
