@@ -36,10 +36,10 @@ public:
             pair<int,char> temp2 = pq.top();
             pq.pop();
 
-            ans = ans + temp1.second;
+            ans += temp1.second;
             temp1.first--;
 
-            ans = ans + temp2.second;
+            ans += temp2.second;
             temp2.first--;
 
             if(temp1.first > 0){
