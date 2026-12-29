@@ -223,6 +223,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankushgarg403/DSA/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ankushgarg403/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/ankushgarg403/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2404-most-frequent-even-element](https://github.com/ankushgarg403/DSA/tree/master/2404-most-frequent-even-element) |
 | [3925-concatenate-array-with-reverse](https://github.com/ankushgarg403/DSA/tree/master/3925-concatenate-array-with-reverse) |
 ## Monotonic Stack
 |  |
@@ -257,6 +258,7 @@
 | [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ankushgarg403/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/ankushgarg403/DSA/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
+| [2404-most-frequent-even-element](https://github.com/ankushgarg403/DSA/tree/master/2404-most-frequent-even-element) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -453,6 +455,7 @@
 | [0299-bulls-and-cows](https://github.com/ankushgarg403/DSA/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/ankushgarg403/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
+| [2404-most-frequent-even-element](https://github.com/ankushgarg403/DSA/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
