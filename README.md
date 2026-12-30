@@ -177,6 +177,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/ankushgarg403/DSA/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1143-longest-common-subsequence](https://github.com/ankushgarg403/DSA/tree/master/1143-longest-common-subsequence) |
 | [1154-day-of-the-year](https://github.com/ankushgarg403/DSA/tree/master/1154-day-of-the-year) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 | [1528-shuffle-string](https://github.com/ankushgarg403/DSA/tree/master/1528-shuffle-string) |
 | [3794-reverse-string-prefix](https://github.com/ankushgarg403/DSA/tree/master/3794-reverse-string-prefix) |
 | [4030-check-ascii-palindromic](https://github.com/ankushgarg403/DSA/tree/master/4030-check-ascii-palindromic) |
@@ -221,6 +222,7 @@
 | [0912-sort-an-array](https://github.com/ankushgarg403/DSA/tree/master/0912-sort-an-array) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ankushgarg403/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1528-shuffle-string](https://github.com/ankushgarg403/DSA/tree/master/1528-shuffle-string) |
 | [1929-concatenation-of-array](https://github.com/ankushgarg403/DSA/tree/master/1929-concatenation-of-array) |
@@ -292,6 +294,7 @@
 | [0912-sort-an-array](https://github.com/ankushgarg403/DSA/tree/master/0912-sort-an-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ankushgarg403/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/ankushgarg403/DSA/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Dynamic Programming
 |  |
@@ -356,6 +359,7 @@
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/ankushgarg403/DSA/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0767-reorganize-string](https://github.com/ankushgarg403/DSA/tree/master/0767-reorganize-string) |
 | [0912-sort-an-array](https://github.com/ankushgarg403/DSA/tree/master/0912-sort-an-array) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -428,6 +432,7 @@
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0349-intersection-of-two-arrays](https://github.com/ankushgarg403/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/ankushgarg403/DSA/tree/master/0367-valid-perfect-square) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 ## Matrix
 |  |
 | ------- |
@@ -643,4 +648,5 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/ankushgarg403/DSA/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
+| [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
