@@ -128,6 +128,7 @@
 | ------- |
 | [0146-lru-cache](https://github.com/ankushgarg403/DSA/tree/master/0146-lru-cache) |
 | [0155-min-stack](https://github.com/ankushgarg403/DSA/tree/master/0155-min-stack) |
+| [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0232-implement-queue-using-stacks](https://github.com/ankushgarg403/DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/ankushgarg403/DSA/tree/master/0295-find-median-from-data-stream) |
 | [0622-design-circular-queue](https://github.com/ankushgarg403/DSA/tree/master/0622-design-circular-queue) |
@@ -164,6 +165,7 @@
 | [0067-add-binary](https://github.com/ankushgarg403/DSA/tree/master/0067-add-binary) |
 | [0151-reverse-words-in-a-string](https://github.com/ankushgarg403/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/ankushgarg403/DSA/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0299-bulls-and-cows](https://github.com/ankushgarg403/DSA/tree/master/0299-bulls-and-cows) |
 | [0316-remove-duplicate-letters](https://github.com/ankushgarg403/DSA/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/ankushgarg403/DSA/tree/master/0402-remove-k-digits) |
@@ -247,6 +249,7 @@
 | [0146-lru-cache](https://github.com/ankushgarg403/DSA/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/ankushgarg403/DSA/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/ankushgarg403/DSA/tree/master/0205-isomorphic-strings) |
+| [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [0217-contains-duplicate](https://github.com/ankushgarg403/DSA/tree/master/0217-contains-duplicate) |
 | [0299-bulls-and-cows](https://github.com/ankushgarg403/DSA/tree/master/0299-bulls-and-cows) |
 | [0347-top-k-frequent-elements](https://github.com/ankushgarg403/DSA/tree/master/0347-top-k-frequent-elements) |
@@ -633,4 +636,8 @@
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/ankushgarg403/DSA/tree/master/0912-sort-an-array) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
