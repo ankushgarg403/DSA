@@ -1,106 +1,79 @@
-class TrieNode{
-    public:
-        char data;
-        TrieNode* children[26];
-        bool isterminal;
-        
-        TrieNode(char ch){
-            data = ch;
-            for(int i = 0 ; i < 26 ; i++){
-                children[i] = NULL;
-            }
-            isterminal = false;
+
+class TrieNode {
+public:
+    TrieNode* children[26];
+    bool isterminal;
+
+    TrieNode() {
+        for(int i = 0; i < 26; i++) {
+            children[i] = NULL;
         }
+        isterminal = false;
+    }
 };
 
 class Trie {
 public:
     TrieNode* root;
+
     Trie() {
-        root = new TrieNode('\0');        
-    }
-    
-    void insertutil(TrieNode* root , string word){
-        if(word.length() == 0){
-            root -> isterminal = true;
-            return;
-        }
-
-        // Assumption all letters are in cap
-        int index = word[0] - 'a';
-        TrieNode* child;
-
-        // Present
-        if(root -> children[index] != NULL){
-            child = root -> children[index];
-        }
-        // Absent
-        else{
-            child = new TrieNode(word[0]);
-            root -> children[index] = child;
-        }
-
-        // Recurrsion
-        insertutil(child,word.substr(1));
-
-
+        root = new TrieNode();
     }
 
+    // INSERT
     void insert(string word) {
-        insertutil(root , word);
-    }
-    
-    bool searchutil(TrieNode* root , string word){
-        if(word.length() == 0){
-            return root -> isterminal;
+
+        TrieNode* curr = root;
+
+        for(int i = 0; i < word.length(); i++) {
+
+            int index = word[i] - 'a';
+
+            if(curr->children[index] == NULL) {
+                curr->children[index] = new TrieNode();
+            }
+
+            curr = curr->children[index];
         }
-    
-        int index = word[0] - 'a';
-        TrieNode* child;
-    
-        if(root -> children[index] != NULL){
-            child = root -> children[index];
-        }
-        else{
-            return false;
-        }
-    
-        return searchutil(child , word.substr(1));
-    
+
+        curr->isterminal = true;
     }
 
+    // SEARCH
     bool search(string word) {
-        return searchutil(root , word);
-    }
-    
-    bool prefixutil(TrieNode* root , string word){
-        if(word.length() == 0){
-            return true;
+
+        TrieNode* curr = root;
+
+        for(int i = 0; i < word.length(); i++) {
+
+            int index = word[i] - 'a';
+
+            if(curr->children[index] == NULL) {
+                return false;
+            }
+
+            curr = curr->children[index];
         }
-    
-        int index = word[0] - 'a';
-        TrieNode* child;
-    
-        if(root -> children[index] != NULL){
-            child = root -> children[index];
-        }
-        else{
-            return false;
-        }
-    
-        return prefixutil(child , word.substr(1));
-    
+
+        return curr->isterminal;
     }
 
+    // STARTS WITH
     bool startsWith(string prefix) {
-        return prefixutil(root , prefix);
+
+        TrieNode* curr = root;
+
+        for(int i = 0; i < prefix.length(); i++) {
+
+            int index = prefix[i] - 'a';
+
+            if(curr->children[index] == NULL) {
+                return false;
+            }
+
+            curr = curr->children[index];
+        }
+
+        return true;
     }
 };
-
-/**
- * Your Trie object will be instantiated and called as such:
- * Trie* obj = new Trie();
- * obj->insert(word);
- * bool param_2 = obj->search(word);
- * bool param_3 = obj->startsWith(prefix);
- */
