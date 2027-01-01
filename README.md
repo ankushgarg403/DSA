@@ -164,6 +164,7 @@
 | [0038-count-and-say](https://github.com/ankushgarg403/DSA/tree/master/0038-count-and-say) |
 | [0058-length-of-last-word](https://github.com/ankushgarg403/DSA/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/ankushgarg403/DSA/tree/master/0067-add-binary) |
+| [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0151-reverse-words-in-a-string](https://github.com/ankushgarg403/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/ankushgarg403/DSA/tree/master/0205-isomorphic-strings) |
 | [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
@@ -196,6 +197,7 @@
 | [0053-maximum-subarray](https://github.com/ankushgarg403/DSA/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/ankushgarg403/DSA/tree/master/0075-sort-colors) |
+| [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ankushgarg403/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ankushgarg403/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -441,6 +443,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ankushgarg403/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## String Matching
@@ -529,6 +532,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/0094-binary-tree-inorder-traversal) |
 | [0098-validate-binary-search-tree](https://github.com/ankushgarg403/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/ankushgarg403/DSA/tree/master/0100-same-tree) |
@@ -657,6 +661,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 ## Hamiltonian Path
 |  |
