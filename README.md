@@ -220,6 +220,7 @@
 | [0908-smallest-range-i](https://github.com/ankushgarg403/DSA/tree/master/0908-smallest-range-i) |
 | [0910-smallest-range-ii](https://github.com/ankushgarg403/DSA/tree/master/0910-smallest-range-ii) |
 | [0912-sort-an-array](https://github.com/ankushgarg403/DSA/tree/master/0912-sort-an-array) |
+| [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
 | [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
@@ -273,6 +274,7 @@
 | [0136-single-number](https://github.com/ankushgarg403/DSA/tree/master/0136-single-number) |
 | [0461-hamming-distance](https://github.com/ankushgarg403/DSA/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/ankushgarg403/DSA/tree/master/0645-set-mismatch) |
+| [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1486-xor-operation-in-an-array](https://github.com/ankushgarg403/DSA/tree/master/1486-xor-operation-in-an-array) |
 | [4030-check-ascii-palindromic](https://github.com/ankushgarg403/DSA/tree/master/4030-check-ascii-palindromic) |
 ## Sorting
@@ -437,6 +439,7 @@
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
+| [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ankushgarg403/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## String Matching
 |  |
@@ -649,4 +652,12 @@
 | [0014-longest-common-prefix](https://github.com/ankushgarg403/DSA/tree/master/0014-longest-common-prefix) |
 | [0208-implement-trie-prefix-tree](https://github.com/ankushgarg403/DSA/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
+## Backtracking
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
+## Hamiltonian Path
+|  |
+| ------- |
+| [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 <!---LeetCode Topics End-->
