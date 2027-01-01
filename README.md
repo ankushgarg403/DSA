@@ -304,6 +304,7 @@
 | [0005-longest-palindromic-substring](https://github.com/ankushgarg403/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/ankushgarg403/DSA/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/ankushgarg403/DSA/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/ankushgarg403/DSA/tree/master/0062-unique-paths) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ankushgarg403/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0337-house-robber-iii](https://github.com/ankushgarg403/DSA/tree/master/0337-house-robber-iii) |
 | [0907-sum-of-subarray-minimums](https://github.com/ankushgarg403/DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -370,6 +371,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ankushgarg403/DSA/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/ankushgarg403/DSA/tree/master/0062-unique-paths) |
 | [0067-add-binary](https://github.com/ankushgarg403/DSA/tree/master/0067-add-binary) |
 | [0319-bulb-switcher](https://github.com/ankushgarg403/DSA/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/ankushgarg403/DSA/tree/master/0367-valid-perfect-square) |
@@ -660,4 +662,8 @@
 |  |
 | ------- |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ankushgarg403/DSA/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
