@@ -14,10 +14,6 @@ public:
             return;
         }
 
-        // if(grid[i][j] == 0){
-        //     remaining--;
-        // }
-
         int temp = grid[i][j];
         grid[i][j] = -1;
 
@@ -37,6 +33,7 @@ public:
 
         for(int i = 0 ; i < grid.size() ; i++){
             for(int j = 0 ; j < grid[0].size() ; j++){
+                
                 if(grid[i][j] != -1) remaining++;
 
                 if(grid[i][j] == 1){
@@ -46,7 +43,6 @@ public:
             }
         }
 
-        // int remaining = grid[0].size() * grid.size();
         solve(grid , count , sr , sc , remaining);
 
         return count;
