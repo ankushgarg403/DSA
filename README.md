@@ -225,6 +225,7 @@
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/ankushgarg403/DSA/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1029-two-city-scheduling](https://github.com/ankushgarg403/DSA/tree/master/1029-two-city-scheduling) |
+| [1219-path-with-maximum-gold](https://github.com/ankushgarg403/DSA/tree/master/1219-path-with-maximum-gold) |
 | [1268-search-suggestions-system](https://github.com/ankushgarg403/DSA/tree/master/1268-search-suggestions-system) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ankushgarg403/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1528-shuffle-string](https://github.com/ankushgarg403/DSA/tree/master/1528-shuffle-string) |
@@ -445,6 +446,7 @@
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
+| [1219-path-with-maximum-gold](https://github.com/ankushgarg403/DSA/tree/master/1219-path-with-maximum-gold) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/ankushgarg403/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 ## String Matching
 |  |
@@ -663,6 +665,7 @@
 | ------- |
 | [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
+| [1219-path-with-maximum-gold](https://github.com/ankushgarg403/DSA/tree/master/1219-path-with-maximum-gold) |
 ## Hamiltonian Path
 |  |
 | ------- |
