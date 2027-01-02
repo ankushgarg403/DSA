@@ -1,55 +1,98 @@
-
 class Solution {
 public:
-    void solve(int col, int n,
-               vector<string>& board,
-               vector<vector<string>>& ans,
-               vector<int>& leftRow,
-               vector<int>& upperDiagonal,
-               vector<int>& lowerDiagonal) {
-
-        if(col == n) {
-            ans.push_back(board);
-            return;
+    void addsolution(vector<vector<int>> &board , vector<vector<string>> &ans , int n){
+        vector<string> temp;
+        
+        for(int i = 0 ; i < n ; i++){
+            string output = "";
+            for(int j = 1 ; j <= n ; j++){
+                if(board[i][j-1] == 1){
+                    output.push_back('Q');
+                }
+                else{
+                    output.push_back('.');
+                }
+            }
+            temp.push_back(output);
         }
+        ans.push_back(temp);
+    }
+    
+    // bool issafe(int col , int row , vector<vector<int>> &board , int n){
+    //     int x = row;
+    //     int y = col;
+        
+    //     // Check for same row
+    //     while(y >= 0){
+    //         if(board[x][y] == 1){
+    //             return false;
+    //         }
+    //         y--;
+    //     }
+        
+    //     x = row;
+    //     y = col;
+    //     // check for diagonal
+    //     while(x >= 0 && y >= 0){
+    //         if(board[x][y] == 1){
+    //             return false;
+    //         }
+    //         x--;
+    //         y--;
+    //     }
+        
+    //     x = row;
+    //     y = col;
+    //     // check for diagonal
+    //     while(x < n && y >= 0){
+    //         if(board[x][y] == 1){
+    //             return false;
+    //         }
+    //         x++;
+    //         y--;
+    //     }
+        
+    //     return true;
+        
+    // }
+  
+    void solve(int col , vector<vector<int>> &board , vector<vector<string>> &ans , int n ,
+    unordered_map<int,bool> &rowmap , unordered_map<int,bool> &uppermap , unordered_map<int,bool> &lowermap){
+        if(col == n){
+            addsolution(board,ans,n);
+            return;
+        }   
+        
+        for(int row = 0 ; row < n ; row++){
+            if(!rowmap[row] &&
+                !uppermap[n-1+col-row] &&
+                !lowermap[row+col]){
 
-        for(int row = 0; row < n; row++) {
+                rowmap[row] = true;
+                uppermap[n-1+col-row] = true;
+                lowermap[row+col] = true;
 
-            if(leftRow[row] == 0 &&
-               upperDiagonal[n-1 + col-row] == 0 &&
-               lowerDiagonal[row+col] == 0) {
+                board[row][col] = 1;
+                solve(col+1,board,ans,n,rowmap,uppermap,lowermap);
+                board[row][col] = 0;
 
-                board[row][col] = 'Q';
-
-                leftRow[row] = 1;
-                upperDiagonal[n-1 + col-row] = 1;
-                lowerDiagonal[row+col] = 1;
-
-                solve(col+1, n, board, ans,
-                      leftRow, upperDiagonal, lowerDiagonal);
-
-                // Backtracking
-                board[row][col] = '.';
-
-                leftRow[row] = 0;
-                upperDiagonal[n-1 + col-row] = 0;
-                lowerDiagonal[row+col] = 0;
+                rowmap[row] = false;
+                uppermap[n-1+col-row] = false;
+                lowermap[row+col] = false;
             }
         }
     }
 
     vector<vector<string>> solveNQueens(int n) {
-
         vector<vector<string>> ans;
-        vector<string> board(n, string(n, '.'));
+        vector<vector<int>> board(n , vector<int>(n,0));
 
-        vector<int> leftRow(n, 0);
-        vector<int> upperDiagonal(2*n-1, 0);
-        vector<int> lowerDiagonal(2*n-1, 0);
-
-        solve(0, n, board, ans,
-              leftRow, upperDiagonal, lowerDiagonal);
-
+        unordered_map<int,bool> rowmap;
+        unordered_map<int,bool> uppermap;
+        unordered_map<int,bool> lowermap;
+        
+        solve(0 , board , ans , n , rowmap , uppermap , lowermap);
+        
         return ans;
     }
 };
