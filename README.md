@@ -194,6 +194,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/ankushgarg403/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ankushgarg403/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/ankushgarg403/DSA/tree/master/0042-trapping-rain-water) |
+| [0051-n-queens](https://github.com/ankushgarg403/DSA/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/ankushgarg403/DSA/tree/master/0053-maximum-subarray) |
 | [0074-search-a-2d-matrix](https://github.com/ankushgarg403/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/ankushgarg403/DSA/tree/master/0075-sort-colors) |
@@ -663,6 +664,7 @@
 ## Backtracking
 |  |
 | ------- |
+| [0051-n-queens](https://github.com/ankushgarg403/DSA/tree/master/0051-n-queens) |
 | [0079-word-search](https://github.com/ankushgarg403/DSA/tree/master/0079-word-search) |
 | [0980-unique-paths-iii](https://github.com/ankushgarg403/DSA/tree/master/0980-unique-paths-iii) |
 | [1219-path-with-maximum-gold](https://github.com/ankushgarg403/DSA/tree/master/1219-path-with-maximum-gold) |
@@ -674,4 +676,8 @@
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/ankushgarg403/DSA/tree/master/0062-unique-paths) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/ankushgarg403/DSA/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
